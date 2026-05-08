@@ -1,0 +1,13 @@
+[package]
+name = "roulette-protocol"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+roulette-bitcoin = { path = "../roulette-bitcoin" }
+roulette-core = { path = "../roulette-core" }
+
+[lib]
+path = "src/lib.rs"

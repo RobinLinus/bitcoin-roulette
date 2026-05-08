@@ -1,0 +1,3 @@
+/target/
+.bitcoin-signet/
+**/*.rs.bk

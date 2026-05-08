@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "crates/roulette-bitcoin",
+    "crates/roulette-client",
+    "crates/roulette-core",
+    "crates/roulette-protocol",
+    "crates/roulette-server",
+    "crates/roulette-tests",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/RobinLinus/bitcoin-roulette"
